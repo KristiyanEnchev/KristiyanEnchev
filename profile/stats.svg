@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Kristiyan Enchev&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 44, Total Commits  : 8882, Total PRs: 1286, Total Issues: 302, Contributed to (last year): 0</desc>
+        <desc id="descId">Total Stars Earned: 44, Total Commits  : 8935, Total PRs: 1295, Total Issues: 302, Contributed to (last year): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 71.94582447731987;
+        stroke-dashoffset: 71.94262184761382;
       }
     }
   
